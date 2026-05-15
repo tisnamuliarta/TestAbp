@@ -1,0 +1,24 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/TestAbp.Domain/TestAbp.Domain.csproj" />
+        <Project Path="src/TestAbp.Application/TestAbp.Application.csproj" />
+        <Project Path="src/TestAbp.EntityFrameworkCore/TestAbp.EntityFrameworkCore.csproj" />
+        <Project Path="src/TestAbp.Web/TestAbp.Web.csproj" />
+        <Project Path="src/TestAbp.Domain.Shared/TestAbp.Domain.Shared.csproj" />
+        <Project Path="src/TestAbp.Application.Contracts/TestAbp.Application.Contracts.csproj" />
+        <Project Path="src/TestAbp.HttpApi/TestAbp.HttpApi.csproj" />
+        <Project Path="src/TestAbp.HttpApi.Client/TestAbp.HttpApi.Client.csproj" />
+        <Project Path="src/TestAbp.DbMigrator/TestAbp.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/TestAbp.Application.Tests/TestAbp.Application.Tests.csproj" />
+        <Project Path="test/TestAbp.Web.Tests/TestAbp.Web.Tests.csproj" />
+        <Project Path="test/TestAbp.EntityFrameworkCore.Tests/TestAbp.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/TestAbp.TestBase/TestAbp.TestBase.csproj" />
+        <Project Path="test/TestAbp.Domain.Tests/TestAbp.Domain.Tests.csproj" />
+        <Project Path="test/TestAbp.HttpApi.Client.ConsoleTestApp/TestAbp.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>

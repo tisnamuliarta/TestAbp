@@ -1,0 +1,113 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "5.3.0",
+      "isInstalled": true,
+      "creationTime": "05/15/2026 07:19:18 +00:00"
+    },
+    "Volo.Abp.Account": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/15/2026 07:19:18 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/15/2026 07:19:18 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/15/2026 07:19:18 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/15/2026 07:19:18 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/15/2026 07:19:18 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/15/2026 07:19:18 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/15/2026 07:19:18 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "TestAbp.Application": {
+      "path": "src/TestAbp.Application/TestAbp.Application.abppkg",
+      "folder": "src"
+    },
+    "TestAbp.Application.Tests": {
+      "path": "test/TestAbp.Application.Tests/TestAbp.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "TestAbp.Domain.Shared": {
+      "path": "src/TestAbp.Domain.Shared/TestAbp.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "TestAbp.Application.Contracts": {
+      "path": "src/TestAbp.Application.Contracts/TestAbp.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "TestAbp.HttpApi": {
+      "path": "src/TestAbp.HttpApi/TestAbp.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "TestAbp.HttpApi.Client": {
+      "path": "src/TestAbp.HttpApi.Client/TestAbp.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "TestAbp.Web": {
+      "path": "src/TestAbp.Web/TestAbp.Web.abppkg",
+      "folder": "src"
+    },
+    "TestAbp.Web.Tests": {
+      "path": "test/TestAbp.Web.Tests/TestAbp.Web.Tests.abppkg",
+      "folder": "test"
+    },
+    "TestAbp.EntityFrameworkCore.Tests": {
+      "path": "test/TestAbp.EntityFrameworkCore.Tests/TestAbp.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "TestAbp.EntityFrameworkCore": {
+      "path": "src/TestAbp.EntityFrameworkCore/TestAbp.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "TestAbp.TestBase": {
+      "path": "test/TestAbp.TestBase/TestAbp.TestBase.abppkg",
+      "folder": "test"
+    },
+    "TestAbp.Domain.Tests": {
+      "path": "test/TestAbp.Domain.Tests/TestAbp.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "TestAbp.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/TestAbp.HttpApi.Client.ConsoleTestApp/TestAbp.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "TestAbp.DbMigrator": {
+      "path": "src/TestAbp.DbMigrator/TestAbp.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "TestAbp.Domain": {
+      "path": "src/TestAbp.Domain/TestAbp.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
