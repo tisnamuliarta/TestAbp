@@ -4,6 +4,7 @@
     "AppName": "TestAbp",
     "Menu:Home": "Home",
     "LongWelcomeMessage": "Welcome to the application. This is a startup project based on the ABP framework. For more information visit",
-    "Welcome": "Welcome"
+    "Welcome": "Welcome",
+    "Employee:DuplicateName": "An employee with the name '{0}' already exists."
   }
 }

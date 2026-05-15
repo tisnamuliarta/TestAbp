@@ -15,7 +15,8 @@ namespace TestAbp.OpenIddict;
 /* Creates initial data that is needed to property run the application
  * and make client-to-server communication possible.
  */
-public class OpenIddictDataSeedContributor : OpenIddictDataSeedContributorBase, IDataSeedContributor, ITransientDependency
+public class OpenIddictDataSeedContributor : OpenIddictDataSeedContributorBase, IDataSeedContributor,
+    ITransientDependency
 {
     public OpenIddictDataSeedContributor(
         IConfiguration configuration,
@@ -23,7 +24,8 @@ public class OpenIddictDataSeedContributor : OpenIddictDataSeedContributorBase, 
         IAbpApplicationManager applicationManager,
         IOpenIddictScopeRepository openIddictScopeRepository,
         IOpenIddictScopeManager scopeManager)
-        : base(configuration, openIddictApplicationRepository, applicationManager, openIddictScopeRepository, scopeManager)
+        : base(configuration, openIddictApplicationRepository, applicationManager, openIddictScopeRepository,
+            scopeManager)
     {
     }
 
@@ -36,17 +38,18 @@ public class OpenIddictDataSeedContributor : OpenIddictDataSeedContributorBase, 
 
     private async Task CreateScopesAsync()
     {
-        await CreateScopesAsync(new OpenIddictScopeDescriptor 
+        await CreateScopesAsync(new OpenIddictScopeDescriptor
         {
-            Name = "TestAbp", 
-            DisplayName = "TestAbp API", 
+            Name = "TestAbp",
+            DisplayName = "TestAbp API",
             Resources = { "TestAbp" }
         });
     }
 
     private async Task CreateApplicationsAsync()
     {
-        var commonScopes = new List<string> {
+        var commonScopes = new List<string>
+        {
             OpenIddictConstants.Permissions.Scopes.Address,
             OpenIddictConstants.Permissions.Scopes.Email,
             OpenIddictConstants.Permissions.Scopes.Phone,
@@ -66,11 +69,12 @@ public class OpenIddictDataSeedContributor : OpenIddictDataSeedContributorBase, 
             await CreateOrUpdateApplicationAsync(
                 applicationType: OpenIddictConstants.ApplicationTypes.Web,
                 name: consoleAndAngularClientId!,
-                type: OpenIddictConstants.ClientTypes.Public,
+                type: OpenIddictConstants.ClientTypes.Confidential,
                 consentType: OpenIddictConstants.ConsentTypes.Implicit,
                 displayName: "Console Test / Angular Application",
-                secret: null,
-                grantTypes: new List<string> {
+                secret: "SECRET_123456",
+                grantTypes: new List<string>
+                {
                     OpenIddictConstants.GrantTypes.AuthorizationCode,
                     OpenIddictConstants.GrantTypes.Password,
                     OpenIddictConstants.GrantTypes.ClientCredentials,
@@ -85,11 +89,6 @@ public class OpenIddictDataSeedContributor : OpenIddictDataSeedContributorBase, 
                 logoUri: "/images/clients/angular.svg"
             );
         }
-
-        
-        
-
-
 
 
         // Swagger Client
@@ -112,7 +111,5 @@ public class OpenIddictDataSeedContributor : OpenIddictDataSeedContributorBase, 
                 logoUri: "/images/clients/swagger.svg"
             );
         }
-
-
     }
 }

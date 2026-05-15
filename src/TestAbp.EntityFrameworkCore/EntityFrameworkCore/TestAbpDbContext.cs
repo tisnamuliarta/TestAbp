@@ -1,4 +1,6 @@
 using Microsoft.EntityFrameworkCore;
+using TestAbp.Employees;
+using TestAbp.EntityTypeConfigurations;
 using Volo.Abp.AuditLogging.EntityFrameworkCore;
 using Volo.Abp.BackgroundJobs.EntityFrameworkCore;
 using Volo.Abp.BlobStoring.Database.EntityFrameworkCore;
@@ -50,6 +52,7 @@ public class TestAbpDbContext :
     public DbSet<IdentityLinkUser> LinkUsers { get; set; }
     public DbSet<IdentityUserDelegation> UserDelegations { get; set; }
     public DbSet<IdentitySession> Sessions { get; set; }
+    public DbSet<Employee> Employees { get; set; }
 
     // Tenant Management
     public DbSet<Tenant> Tenants { get; set; }
@@ -60,7 +63,6 @@ public class TestAbpDbContext :
     public TestAbpDbContext(DbContextOptions<TestAbpDbContext> options)
         : base(options)
     {
-
     }
 
     protected override void OnModelCreating(ModelBuilder builder)
@@ -78,7 +80,7 @@ public class TestAbpDbContext :
         builder.ConfigureOpenIddict();
         builder.ConfigureTenantManagement();
         builder.ConfigureBlobStoring();
-        
+
         /* Configure your own tables/entities inside here */
 
         //builder.Entity<YourEntity>(b =>
@@ -87,5 +89,8 @@ public class TestAbpDbContext :
         //    b.ConfigureByConvention(); //auto configure for the base class props
         //    //...
         //});
+
+        builder.ApplyConfiguration(new EmployeeConfiguration(TestAbpConsts.DbTablePrefix,
+            TestAbpConsts.DbSchema));
     }
 }
